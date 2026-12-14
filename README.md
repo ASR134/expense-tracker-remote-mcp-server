@@ -9,3 +9,5 @@ But there are some issues -
 3.  No authorization - any user could see expenses of other users.
 
 So we must resolve these 3 issues if building it further - use postgresql
+
+> **Security Note:** Do not use the remote server, as it currently lacks authentication and authorization. Anyone with access may be able to view your expense data. For privacy and security, use the local version instead: [Expense Tracker Local MCP Server](https://github.com/ASR134/expense-tracker-mcp-server).
