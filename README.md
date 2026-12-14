@@ -1,6 +1,6 @@
 This is the remote version of expense-tracker-local-mcp-server.
 
-Its url - https://expense-tracker-remote-mcp-server-aubo.onrender.com/mcp
+Url of remote server - https://expense-tracker-remote-mcp-server-aubo.onrender.com/mcp
 
 But there are some issues -
 1. If using this remote server for multiple users there is no concurrency as it uses synchronous SQLite db. Although SQLite has asynchronous version but its concurrency writes
