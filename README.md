@@ -1,4 +1,4 @@
-This is the remote version on expense-tracker-local-mcp-server.
+This is the remote version of expense-tracker-local-mcp-server.
 
 Its url - https://expense-tracker-remote-mcp-server-aubo.onrender.com/mcp
 
